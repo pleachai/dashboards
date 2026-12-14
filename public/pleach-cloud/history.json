@@ -1145,6 +1145,12 @@
       "remaining": 255,
       "done": 48,
       "scope": 303
+    },
+    {
+      "date": "2026-12-14",
+      "remaining": 255,
+      "done": 0,
+      "scope": 255
     }
   ]
 }
