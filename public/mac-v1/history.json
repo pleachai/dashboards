@@ -1283,6 +1283,12 @@
       "remaining": 135,
       "done": 15,
       "scope": 150
+    },
+    {
+      "date": "2027-01-01",
+      "remaining": 135,
+      "done": 8,
+      "scope": 143
     }
   ]
 }
