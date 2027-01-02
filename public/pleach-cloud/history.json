@@ -1259,6 +1259,12 @@
       "remaining": 255,
       "done": 0,
       "scope": 255
+    },
+    {
+      "date": "2027-01-02",
+      "remaining": 255,
+      "done": 0,
+      "scope": 255
     }
   ]
 }
